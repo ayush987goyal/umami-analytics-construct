@@ -8,7 +8,8 @@ const project = new awscdk.AwsCdkConstructLibrary({
   packageManager: javascript.NodePackageManager.YARN_CLASSIC,
   projenUpgradeSecret: 'PROJEN_GITHUB_TOKEN',
   minNodeVersion: '20.0.0',
-  workflowNodeVersion: '22.x',
+  workflowNodeVersion: '24.x',
+  npmTrustedPublishing: true,
   jsiiVersion: '~6.0.0',
   typescriptVersion: '~6.0.0',
   jestOptions: {
