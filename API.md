@@ -4,6 +4,8 @@
 
 ### UmamiAnalyticsConstruct <a name="UmamiAnalyticsConstruct" id="umami-analytics-construct.UmamiAnalyticsConstruct"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 AWS CDK v2 construct that deploys Umami Analytics on AWS Fargate behind an Application Load Balancer and CloudFront distribution, backed by an RDS PostgreSQL database in private subnets.
 
 #### Initializers <a name="Initializers" id="umami-analytics-construct.UmamiAnalyticsConstruct.Initializer"></a>
@@ -60,7 +62,7 @@ Returns a string representation of this construct.
 ##### `with` <a name="with" id="umami-analytics-construct.UmamiAnalyticsConstruct.with"></a>
 
 ```typescript
-public with(mixins: IMixin): IConstruct
+public with(mixins: ...IMixin[]): IConstruct
 ```
 
 Applies one or more mixins to this construct.
@@ -72,7 +74,7 @@ constructs.
 
 ###### `mixins`<sup>Required</sup> <a name="mixins" id="umami-analytics-construct.UmamiAnalyticsConstruct.with.parameter.mixins"></a>
 
-- *Type:* constructs.IMixin
+- *Type:* ...constructs.IMixin[]
 
 The mixins to apply.
 
